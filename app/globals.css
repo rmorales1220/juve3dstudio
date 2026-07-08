@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-ink text-bone font-sans antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Subtle grain / gradient atmosphere for the dark theme */
+.bg-atmosphere {
+  background:
+    radial-gradient(60% 55% at 15% 0%, rgba(192, 110, 79, 0.14), transparent 60%),
+    radial-gradient(50% 50% at 100% 20%, rgba(169, 123, 83, 0.1), transparent 55%),
+    #0e0d0b;
+}
+
+.section-rule {
+  @apply h-px w-full bg-ink-line;
+}
+
+/* Thin uppercase eyebrow label */
+.eyebrow {
+  @apply text-xs uppercase tracking-widest2 text-terracotta-soft font-sans;
+}
+
+::selection {
+  background: rgba(192, 110, 79, 0.35);
+  color: #f2ede4;
+}
+
+/* Custom scrollbar for a refined feel */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #0e0d0b;
+}
+::-webkit-scrollbar-thumb {
+  background: #2b2620;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3a342c;
+}

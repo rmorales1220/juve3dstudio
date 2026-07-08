@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="750" viewBox="0 0 1000 750" role="img" aria-label="Reforma Atico Urbano">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b1814"/>
+      <stop offset="1" stop-color="#0e0d0b"/>
+    </linearGradient>
+    <radialGradient id="s" cx="30%" cy="18%" r="60%">
+      <stop offset="0" stop-color="#9c543a" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#9c543a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1000" height="750" fill="url(#g)"/>
+  <rect width="1000" height="750" fill="url(#s)"/>
+  <rect x="120" y="360" width="90" height="240" fill="#9c543a" opacity="0.35" /><rect x="250" y="420" width="90" height="180" fill="#c06e4f" opacity="0.55" /><rect x="380" y="480" width="90" height="120" fill="#9c543a" opacity="0.75" /><rect x="510" y="240" width="90" height="360" fill="#c06e4f" opacity="0.35" /><rect x="640" y="300" width="90" height="300" fill="#9c543a" opacity="0.55" /><rect x="770" y="360" width="90" height="240" fill="#c06e4f" opacity="0.75" />
+  <line x1="0" y1="600" x2="1000" y2="600" stroke="#c06e4f" stroke-opacity="0.5" stroke-width="2"/>
+  <circle cx="820" cy="150" r="60" fill="#9c543a" opacity="0.5"/>
+</svg>
